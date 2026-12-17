@@ -1,0 +1,336 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Kent L. Fernandez</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f6fb;
+            color: #14213d;
+            line-height: 1.6;
+        }
+
+        header {
+            background: #14213d;
+            color: white;
+            padding: 22px 8%;
+        }
+
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        header h2 {
+            color: #fca311;
+        }
+
+        nav {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover,
+        nav a.active {
+            color: #fca311;
+        }
+
+        .hero {
+            background: #14213d;
+            color: white;
+            text-align: center;
+            padding: 65px 20px;
+        }
+
+        .hero h1 {
+            font-size: 38px;
+            margin-bottom: 12px;
+        }
+
+        .hero p {
+            color: #dce3f0;
+            max-width: 650px;
+            margin: auto;
+        }
+
+        .container {
+            width: 85%;
+            max-width: 1050px;
+            margin: 45px auto;
+        }
+
+        .contact-layout {
+            display: grid;
+            grid-template-columns: 1fr 1.3fr;
+            gap: 30px;
+        }
+
+        .contact-info,
+        .contact-form {
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.07);
+        }
+
+        h2 {
+            margin-bottom: 20px;
+        }
+
+        .info-item {
+            margin-bottom: 22px;
+        }
+
+        .info-item h3 {
+            color: #fca311;
+            margin-bottom: 5px;
+        }
+
+        .info-item p {
+            color: #555;
+            overflow-wrap: anywhere;
+        }
+
+        .info-item a {
+            color: #14213d;
+            text-decoration: none;
+        }
+
+        .contact-form label {
+            display: block;
+            font-weight: bold;
+            margin: 15px 0 6px;
+        }
+
+        .contact-form input,
+        .contact-form textarea {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ccd2df;
+            border-radius: 6px;
+            font-family: Arial, sans-serif;
+            font-size: 15px;
+        }
+
+        .contact-form textarea {
+            height: 130px;
+            resize: vertical;
+        }
+
+        .contact-form button {
+            background: #fca311;
+            color: #14213d;
+            border: none;
+            padding: 13px 25px;
+            border-radius: 6px;
+            font-weight: bold;
+            font-size: 15px;
+            cursor: pointer;
+            margin-top: 18px;
+        }
+
+        .contact-form button:hover {
+            background: #e89400;
+        }
+
+        .note {
+            color: #666;
+            font-size: 13px;
+            margin-top: 12px;
+        }
+
+        footer {
+            background: #14213d;
+            color: white;
+            text-align: center;
+            padding: 25px;
+            margin-top: 60px;
+        }
+
+        footer span {
+            color: #fca311;
+        }
+
+        @media (max-width: 750px) {
+            .contact-layout {
+                grid-template-columns: 1fr;
+            }
+
+            .header-content {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            nav {
+                justify-content: center;
+            }
+
+            .hero h1 {
+                font-size: 30px;
+            }
+
+            .container {
+                width: 90%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="header-content">
+            <h2>Kent L. Fernandez</h2>
+
+            <nav>
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="projects.html">Projects</a>
+                <a href="contact.html" class="active">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+        <section class="hero">
+            <h1>Contact Me</h1>
+            <p>
+                Thank you for visiting my personal portfolio.
+                Feel free to contact me for questions, suggestions,
+                or opportunities to connect.
+            </p>
+        </section>
+
+        <section class="container">
+
+            <div class="contact-layout">
+
+                <section class="contact-info">
+                    <h2>Get In Touch</h2>
+
+                    <div class="info-item">
+                        <h3>👤 Name</h3>
+                        <p>Kent L. Fernandez</p>
+                    </div>
+
+                    <div class="info-item">
+                        <h3>🎓 University</h3>
+                        <p>Shu-Te University</p>
+                    </div>
+
+                    <div class="info-item">
+                        <h3>💻 Interest</h3>
+                        <p>Information Technology and Web Development</p>
+                    </div>
+
+                    <div class="info-item">
+                        <h3>📩 Email</h3>
+                        <p>
+                            <a href="mailto:s25101334@stu.edu.tw">
+                                s25101334@stu.edu.tw
+                            </a>
+                        </p>
+                    </div>
+                </section>
+
+                <section class="contact-form">
+                    <h2>Send a Message</h2>
+
+                    <form id="messageForm">
+
+                        <label for="name">Your Name</label>
+                        <input
+                            type="text"
+                            id="name"
+                            placeholder="Enter your name"
+                            required
+                        >
+
+                        <label for="email">Your Email</label>
+                        <input
+                            type="email"
+                            id="email"
+                            placeholder="Enter your email"
+                            required
+                        >
+
+                        <label for="message">Your Message</label>
+                        <textarea
+                            id="message"
+                            placeholder="Write your message here..."
+                            required
+                        ></textarea>
+
+                        <button type="submit">Send Message</button>
+
+                        <p class="note">
+                            This form opens your email application.
+                            It does not store messages on a server.
+                        </p>
+
+                    </form>
+                </section>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 <span>Kent L. Fernandez</span></p>
+        <p>Student at Shu-Te University | Personal Portfolio Website</p>
+    </footer>
+
+    <script>
+        const messageForm = document.getElementById("messageForm");
+
+        messageForm.addEventListener("submit", function(event) {
+            event.preventDefault();
+
+            const name = document.getElementById("name").value;
+            const email = document.getElementById("email").value;
+            const message = document.getElementById("message").value;
+
+            const yourEmail = "s25101334@stu.edu.tw";
+
+            const subject = encodeURIComponent(
+                "Portfolio Message from " + name
+            );
+
+            const body = encodeURIComponent(
+                "Name: " + name +
+                "\nEmail: " + email +
+                "\n\nMessage:\n" + message
+            );
+
+            window.location.href =
+                "mailto:" + yourEmail +
+                "?subject=" + subject +
+                "&body=" + body;
+        });
+    </script>
+
+</body>
+</html>

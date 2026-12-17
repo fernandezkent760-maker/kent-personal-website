@@ -1,0 +1,332 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Me | Kent L. Fernandez</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f6fb;
+            color: #14213d;
+            line-height: 1.7;
+        }
+
+        header {
+            background: #14213d;
+            color: white;
+            padding: 20px 8%;
+        }
+
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .logo {
+            color: #fca311;
+            font-size: 23px;
+        }
+
+        nav {
+            display: flex;
+            gap: 22px;
+            flex-wrap: wrap;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover,
+        nav a.active {
+            color: #fca311;
+        }
+
+        .hero {
+            background: linear-gradient(135deg, #14213d, #263f68);
+            color: white;
+            text-align: center;
+            padding: 65px 20px;
+        }
+
+        .hero h1 {
+            font-size: 40px;
+            margin-bottom: 10px;
+        }
+
+        .hero p {
+            color: #dce3f0;
+        }
+
+        .container {
+            width: 85%;
+            max-width: 1050px;
+            margin: 45px auto;
+        }
+
+        .section-card {
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            margin-bottom: 25px;
+            box-shadow: 0 5px 18px rgba(0,0,0,0.06);
+        }
+
+        .section-card h2 {
+            color: #14213d;
+            margin-bottom: 15px;
+            border-left: 5px solid #fca311;
+            padding-left: 12px;
+        }
+
+        .section-card p {
+            color: #647087;
+            margin-bottom: 12px;
+        }
+
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 18px;
+        }
+
+        .info-item {
+            background: #f4f6fb;
+            padding: 18px;
+            border-radius: 8px;
+        }
+
+        .info-item h3 {
+            color: #d88900;
+            font-size: 16px;
+            margin-bottom: 5px;
+        }
+
+        .info-item p {
+            margin: 0;
+            color: #14213d;
+        }
+
+        .interest-list {
+            padding-left: 22px;
+            color: #647087;
+        }
+
+        .interest-list li {
+            margin-bottom: 8px;
+        }
+
+        .goal-box {
+            background: #14213d;
+            color: white;
+            padding: 30px;
+            border-radius: 12px;
+        }
+
+        .goal-box h2 {
+            color: #fca311;
+            margin-bottom: 12px;
+        }
+
+        .goal-box p {
+            color: #e3e9f3;
+        }
+
+        footer {
+            background: #0d172b;
+            color: white;
+            text-align: center;
+            padding: 25px 15px;
+            margin-top: 60px;
+        }
+
+        footer span {
+            color: #fca311;
+        }
+
+        @media (max-width: 700px) {
+            .header-content {
+                flex-direction: column;
+            }
+
+            nav {
+                justify-content: center;
+            }
+
+            .info-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .hero h1 {
+                font-size: 32px;
+            }
+
+            .container {
+                width: 90%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="header-content">
+            <h2 class="logo">Kent L. Fernandez</h2>
+
+            <nav>
+                <a href="index.html">Home</a>
+                <a href="about.html" class="active">About</a>
+                <a href="projects.html">Projects</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+        <section class="hero">
+            <h1>About Me</h1>
+            <p>Learn more about my background, education, interests, and goals.</p>
+        </section>
+
+        <section class="container">
+
+            <article class="section-card">
+                <h2>Who Am I?</h2>
+
+                <p>
+                    Hello! My name is Kent L. Fernandez. I am a student
+                    at Shu-Te University with an interest in Information
+                    Technology and computer-related subjects.
+                </p>
+
+                <p>
+                    I created this personal portfolio to introduce myself,
+                    present my academic work, and share the knowledge
+                    and experiences I gain throughout my university studies.
+                </p>
+            </article>
+
+            <article class="section-card">
+                <h2>Personal Information</h2>
+
+                <div class="info-grid">
+
+                    <div class="info-item">
+                        <h3>Full Name</h3>
+                        <p>Kent L. Fernandez</p>
+                    </div>
+
+                    <div class="info-item">
+                        <h3>University</h3>
+                        <p>Shu-Te University</p>
+                    </div>
+
+                    <div class="info-item">
+                        <h3>Role</h3>
+                        <p>University Student</p>
+                    </div>
+
+                    <div class="info-item">
+                        <h3>Field of Interest</h3>
+                        <p>Information Technology</p>
+                    </div>
+
+                    <div class="info-item">
+                        <h3>Email Address</h3>
+                        <p>s25101334@stu.edu.tw</p>
+                    </div>
+
+                    <div class="info-item">
+                        <h3>Portfolio</h3>
+                        <p>Personal Portfolio Website</p>
+                    </div>
+
+                </div>
+            </article>
+
+            <article class="section-card">
+                <h2>Educational Background</h2>
+
+                <p>
+                    I am currently studying at Shu-Te University.
+                    My university experience allows me to explore
+                    different areas of technology and develop my
+                    understanding of computer-related subjects.
+                </p>
+
+                <p>
+                    Through classroom activities, assignments,
+                    and projects, I continue to develop my academic
+                    knowledge and practical skills.
+                </p>
+            </article>
+
+            <article class="section-card">
+                <h2>My Interests and Learning Areas</h2>
+
+                <ul class="interest-list">
+                    <li>Web development using HTML and CSS</li>
+                    <li>Database management and organization</li>
+                    <li>Computer systems and operating systems</li>
+                    <li>Learning about modern technology</li>
+                    <li>Creating practical academic projects</li>
+                    <li>Improving problem-solving skills</li>
+                </ul>
+            </article>
+
+            <article class="section-card">
+                <h2>My Learning Experience</h2>
+
+                <p>
+                    Working on academic activities and projects helps
+                    me understand how technology can be used to solve
+                    practical problems.
+                </p>
+
+                <p>
+                    Creating this portfolio also gives me an opportunity
+                    to practice organizing website content, writing HTML,
+                    applying CSS, and arranging information in a clear
+                    and accessible format.
+                </p>
+            </article>
+
+            <section class="goal-box">
+                <h2>My Future Goals</h2>
+
+                <p>
+                    My goal is to continue learning about Information
+                    Technology, improve my technical abilities, and gain
+                    more experience through academic and personal projects.
+                    I hope to use the knowledge I gain at university
+                    to prepare for future opportunities in the technology field.
+                </p>
+            </section>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 <span>Kent L. Fernandez</span>. All Rights Reserved.</p>
+        <p>Student at Shu-Te University | Personal Portfolio Website</p>
+    </footer>
+
+</body>
+</html>

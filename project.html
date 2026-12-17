@@ -1,0 +1,414 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Projects | Kent L. Fernandez</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f6fb;
+            color: #14213d;
+            line-height: 1.7;
+        }
+
+        header {
+            background: #14213d;
+            color: white;
+            padding: 20px 8%;
+        }
+
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .logo {
+            color: #fca311;
+            font-size: 23px;
+        }
+
+        nav {
+            display: flex;
+            gap: 22px;
+            flex-wrap: wrap;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover,
+        nav a.active {
+            color: #fca311;
+        }
+
+        .hero {
+            background: linear-gradient(135deg, #14213d, #263f68);
+            color: white;
+            text-align: center;
+            padding: 65px 20px;
+        }
+
+        .hero h1 {
+            font-size: 40px;
+            margin-bottom: 10px;
+        }
+
+        .hero p {
+            color: #dce3f0;
+        }
+
+        .container {
+            width: 85%;
+            max-width: 1100px;
+            margin: 45px auto;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 35px;
+        }
+
+        .section-title h2 {
+            font-size: 30px;
+            margin-bottom: 8px;
+        }
+
+        .section-title p {
+            color: #647087;
+        }
+
+        .project-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 25px;
+        }
+
+        .project-card {
+            background: white;
+            border-radius: 12px;
+            padding: 30px;
+            box-shadow: 0 5px 18px rgba(0,0,0,0.06);
+            transition: 0.3s;
+        }
+
+        .project-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .project-icon {
+            font-size: 40px;
+            margin-bottom: 15px;
+        }
+
+        .project-card h3 {
+            font-size: 21px;
+            margin-bottom: 12px;
+        }
+
+        .project-card p {
+            color: #647087;
+            margin-bottom: 15px;
+        }
+
+        .tag-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-top: 15px;
+        }
+
+        .tag {
+            background: #edf1f8;
+            color: #263f68;
+            padding: 6px 12px;
+            border-radius: 20px;
+            font-size: 13px;
+            font-weight: bold;
+        }
+
+        .status {
+            display: inline-block;
+            background: #fff2d9;
+            color: #875500;
+            padding: 5px 10px;
+            border-radius: 5px;
+            font-size: 12px;
+            font-weight: bold;
+            margin-bottom: 12px;
+        }
+
+        .learning-section {
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            margin-top: 35px;
+            box-shadow: 0 5px 18px rgba(0,0,0,0.06);
+        }
+
+        .learning-section h2 {
+            margin-bottom: 15px;
+            border-left: 5px solid #fca311;
+            padding-left: 12px;
+        }
+
+        .learning-section p {
+            color: #647087;
+            margin-bottom: 12px;
+        }
+
+        .contact-banner {
+            background: #14213d;
+            color: white;
+            text-align: center;
+            padding: 50px 20px;
+            margin-top: 60px;
+        }
+
+        .contact-banner h2 {
+            margin-bottom: 12px;
+        }
+
+        .contact-banner p {
+            color: #dce3f0;
+            margin-bottom: 20px;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #fca311;
+            color: #14213d;
+            padding: 12px 25px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        footer {
+            background: #0d172b;
+            color: white;
+            text-align: center;
+            padding: 25px 15px;
+        }
+
+        footer span {
+            color: #fca311;
+        }
+
+        @media (max-width: 750px) {
+            .header-content {
+                flex-direction: column;
+            }
+
+            nav {
+                justify-content: center;
+            }
+
+            .project-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .hero h1 {
+                font-size: 32px;
+            }
+
+            .container {
+                width: 90%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="header-content">
+
+            <h2 class="logo">Kent L. Fernandez</h2>
+
+            <nav>
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="projects.html" class="active">Projects</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+
+        </div>
+    </header>
+
+    <main>
+
+        <section class="hero">
+            <h1>My Projects</h1>
+
+            <p>
+                A collection of my academic work, practice activities,
+                and learning experiences in Information Technology.
+            </p>
+        </section>
+
+        <section class="container">
+
+            <div class="section-title">
+                <h2>Academic and Personal Projects</h2>
+
+                <p>
+                    These projects represent topics and skills
+                    I have explored during my learning journey.
+                </p>
+            </div>
+
+            <div class="project-grid">
+
+                <article class="project-card">
+
+                    <div class="project-icon">🌐</div>
+
+                    <span class="status">Current Project</span>
+
+                    <h3>Personal Portfolio Website</h3>
+
+                    <p>
+                        A personal website designed to introduce my
+                        background, educational information, interests,
+                        projects, and contact details. It uses multiple
+                        web pages with a consistent and responsive layout.
+                    </p>
+
+                    <div class="tag-list">
+                        <span class="tag">HTML</span>
+                        <span class="tag">CSS</span>
+                        <span class="tag">Responsive Design</span>
+                    </div>
+
+                </article>
+
+                <article class="project-card">
+
+                    <div class="project-icon">🗄️</div>
+
+                    <span class="status">Academic Practice</span>
+
+                    <h3>Student Database Management System</h3>
+
+                    <p>
+                        A student database project created to explore
+                        how student information can be organized and
+                        managed. The practice includes student records,
+                        adding information, editing details, and
+                        viewing stored records.
+                    </p>
+
+                    <div class="tag-list">
+                        <span class="tag">Database Concepts</span>
+                        <span class="tag">Student Records</span>
+                        <span class="tag">Web Development</span>
+                    </div>
+
+                </article>
+
+                <article class="project-card">
+
+                    <div class="project-icon">💻</div>
+
+                    <span class="status">Learning Activity</span>
+
+                    <h3>Web Development Exercises</h3>
+
+                    <p>
+                        Practice activities focused on understanding
+                        the structure of web pages, using HTML elements,
+                        applying CSS styles, and creating organized
+                        website layouts.
+                    </p>
+
+                    <div class="tag-list">
+                        <span class="tag">HTML</span>
+                        <span class="tag">CSS</span>
+                        <span class="tag">Web Design</span>
+                    </div>
+
+                </article>
+
+                <article class="project-card">
+
+                    <div class="project-icon">🖥️</div>
+
+                    <span class="status">Learning Activity</span>
+
+                    <h3>Computer Systems and OS Learning</h3>
+
+                    <p>
+                        Learning activities related to computer memory,
+                        operating systems, and basic computer system
+                        operations. These topics help build my
+                        understanding of how computers work.
+                    </p>
+
+                    <div class="tag-list">
+                        <span class="tag">Computer Systems</span>
+                        <span class="tag">Operating Systems</span>
+                        <span class="tag">Technology</span>
+                    </div>
+
+                </article>
+
+            </div>
+
+            <section class="learning-section">
+
+                <h2>What I Learn from My Projects</h2>
+
+                <p>
+                    Working on projects helps me connect classroom
+                    lessons with practical activities. I learn how
+                    to organize information, plan website structures,
+                    solve simple technical problems, and improve
+                    my understanding of computer technologies.
+                </p>
+
+                <p>
+                    I also learn the importance of patience,
+                    organization, testing, and continuous improvement
+                    when developing a project.
+                </p>
+
+            </section>
+
+        </section>
+
+        <section class="contact-banner">
+
+            <h2>Want to Know More?</h2>
+
+            <p>
+                Visit my contact page to find my university email address.
+            </p>
+
+            <a href="contact.html" class="btn">Contact Me</a>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 <span>Kent L. Fernandez</span>. All Rights Reserved.</p>
+        <p>Student at Shu-Te University | Personal Portfolio Website</p>
+    </footer>
+
+</body>
+</html>

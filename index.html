@@ -1,0 +1,473 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Kent L. Fernandez | Personal Portfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f6fb;
+            color: #14213d;
+            line-height: 1.7;
+        }
+
+        header {
+            background: #14213d;
+            color: white;
+            padding: 20px 8%;
+        }
+
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .logo {
+            color: #fca311;
+            font-size: 23px;
+        }
+
+        nav {
+            display: flex;
+            gap: 22px;
+            flex-wrap: wrap;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover,
+        nav a.active {
+            color: #fca311;
+        }
+
+        .hero {
+            background: linear-gradient(135deg, #14213d, #263f68);
+            color: white;
+            padding: 75px 8%;
+        }
+
+        .hero-content {
+            max-width: 1100px;
+            margin: auto;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 50px;
+        }
+
+        .hero-text {
+            flex: 1;
+        }
+
+        .hero-text .welcome {
+            color: #fca311;
+            font-weight: bold;
+            letter-spacing: 2px;
+            margin-bottom: 12px;
+        }
+
+        .hero-text h1 {
+            font-size: 46px;
+            line-height: 1.2;
+            margin-bottom: 15px;
+        }
+
+        .hero-text h1 span {
+            color: #fca311;
+        }
+
+        .hero-text h3 {
+            font-size: 21px;
+            margin-bottom: 18px;
+            color: #dce3f0;
+        }
+
+        .hero-text p {
+            color: #e3e9f3;
+            max-width: 600px;
+            margin-bottom: 25px;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 25px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .btn-primary {
+            background: #fca311;
+            color: #14213d;
+        }
+
+        .btn-secondary {
+            border: 2px solid white;
+            color: white;
+        }
+
+        .btn:hover {
+            opacity: 0.85;
+        }
+
+        .profile-container {
+            width: 290px;
+            height: 290px;
+            flex-shrink: 0;
+            border: 6px solid #fca311;
+            border-radius: 50%;
+            overflow: hidden;
+            background: #dce3f0;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+        }
+
+        .profile-container img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .section {
+            padding: 65px 8%;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .section-title h2 {
+            font-size: 32px;
+            margin-bottom: 8px;
+        }
+
+        .section-title p {
+            color: #647087;
+        }
+
+        .cards {
+            max-width: 1100px;
+            margin: auto;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+        }
+
+        .card {
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 5px 18px rgba(0,0,0,0.06);
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-6px);
+        }
+
+        .card .icon {
+            font-size: 35px;
+            margin-bottom: 15px;
+        }
+
+        .card h3 {
+            margin-bottom: 12px;
+            color: #14213d;
+        }
+
+        .card p {
+            color: #647087;
+            margin-bottom: 15px;
+        }
+
+        .card a {
+            color: #d88900;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .about-section {
+            background: white;
+        }
+
+        .about-content {
+            max-width: 900px;
+            margin: auto;
+            text-align: center;
+        }
+
+        .about-content p {
+            color: #647087;
+            margin-bottom: 18px;
+        }
+
+        .contact-banner {
+            background: #14213d;
+            color: white;
+            text-align: center;
+            padding: 55px 20px;
+        }
+
+        .contact-banner h2 {
+            font-size: 30px;
+            margin-bottom: 12px;
+        }
+
+        .contact-banner p {
+            color: #dce3f0;
+            margin-bottom: 22px;
+        }
+
+        footer {
+            background: #0d172b;
+            color: white;
+            text-align: center;
+            padding: 25px 15px;
+        }
+
+        footer span {
+            color: #fca311;
+        }
+
+        @media (max-width: 800px) {
+            .hero-content {
+                flex-direction: column-reverse;
+                text-align: center;
+            }
+
+            .hero-buttons {
+                justify-content: center;
+            }
+
+            .hero-text h1 {
+                font-size: 36px;
+            }
+
+            .profile-container {
+                width: 230px;
+                height: 230px;
+            }
+
+            .cards {
+                grid-template-columns: 1fr;
+            }
+
+            .header-content {
+                flex-direction: column;
+            }
+
+            nav {
+                justify-content: center;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <div class="header-content">
+
+            <h2 class="logo">Kent L. Fernandez</h2>
+
+            <nav>
+                <a href="index.html" class="active">Home</a>
+                <a href="about.html">About</a>
+                <a href="projects.html">Projects</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+
+        </div>
+    </header>
+
+    <main>
+
+        <!-- HOME / HERO SECTION -->
+        <section class="hero">
+
+            <div class="hero-content">
+
+                <div class="hero-text">
+
+                    <p class="welcome">WELCOME TO MY PERSONAL WEBSITE</p>
+
+                    <h1>
+                        Hello, I'm <span>Kent L. Fernandez</span>
+                    </h1>
+
+                    <h3>Student at Shu-Te University | Aspiring IT Professional</h3>
+
+                    <p>
+                        Welcome to my personal portfolio website.
+                        I am a university student interested in technology,
+                        computer systems, database management, and web development.
+                        This website introduces my background, learning experiences,
+                        projects, and interests in the field of Information Technology.
+                    </p>
+
+                    <div class="hero-buttons">
+                        <a href="about.html" class="btn btn-primary">
+                            About Me
+                        </a>
+
+                        <a href="projects.html" class="btn btn-secondary">
+                            View My Projects
+                        </a>
+                    </div>
+
+                </div>
+
+                <!-- PROFILE PICTURE -->
+                <div class="profile-container">
+                    <img
+                        src="asset/image/profile.jpg"
+                        alt="Profile picture of Kent L. Fernandez"
+                    >
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- INTRODUCTION -->
+        <section class="section about-section">
+
+            <div class="section-title">
+                <h2>About My Website</h2>
+                <p>Get to know more about me and my learning journey.</p>
+            </div>
+
+            <div class="about-content">
+
+                <p>
+                    This personal portfolio serves as a presentation of my
+                    academic background, personal interests, and experiences
+                    as a university student at Shu-Te University.
+                </p>
+
+                <p>
+                    Through this website, I want to share my interest in
+                    Information Technology and document the knowledge and
+                    skills I develop through my studies and projects.
+                </p>
+
+            </div>
+
+        </section>
+
+        <!-- WEBSITE SECTIONS -->
+        <section class="section">
+
+            <div class="section-title">
+                <h2>Explore My Portfolio</h2>
+                <p>Discover different sections of my personal website.</p>
+            </div>
+
+            <div class="cards">
+
+                <div class="card">
+                    <div class="icon">👨‍🎓</div>
+                    <h3>About Me</h3>
+
+                    <p>
+                        Learn about my educational background,
+                        personal interests, goals, and journey
+                        as a student at Shu-Te University.
+                    </p>
+
+                    <a href="about.html">Read More →</a>
+                </div>
+
+                <div class="card">
+                    <div class="icon">💻</div>
+                    <h3>My Projects</h3>
+
+                    <p>
+                        Explore my academic projects and learning
+                        activities related to web development,
+                        databases, and computer technology.
+                    </p>
+
+                    <a href="projects.html">View Projects →</a>
+                </div>
+
+                <div class="card">
+                    <div class="icon">📩</div>
+                    <h3>Contact Me</h3>
+
+                    <p>
+                        Visit my contact page to find my university
+                        email address and learn how to send me
+                        a message.
+                    </p>
+
+                    <a href="contact.html">Contact Me →</a>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- CONTACT BANNER -->
+        <section class="contact-banner">
+
+            <h2>Thank You for Visiting!</h2>
+
+            <p>
+                Feel free to explore my website and learn more
+                about my academic journey and interests.
+            </p>
+
+            <a href="contact.html" class="btn btn-primary">
+                Get In Touch
+            </a>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+
+        <p>
+            © 2026 <span>Kent L. Fernandez</span>.
+            All Rights Reserved.
+        </p>
+
+        <p>
+            Student at Shu-Te University |
+            Personal Portfolio Website
+        </p>
+
+    </footer>
+
+</body>
+</html>
