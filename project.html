@@ -4,6 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Academic and personal projects of Kent L. Fernandez.">
     <title>My Projects | Kent L. Fernandez</title>
 
     <style>
@@ -18,6 +19,7 @@
             background: #f4f6fb;
             color: #14213d;
             line-height: 1.7;
+            transition: background 0.3s, color 0.3s;
         }
 
         header {
@@ -54,6 +56,23 @@
         nav a:hover,
         nav a.active {
             color: #fca311;
+        }
+
+        /* Dark/Light Mode Button */
+        .theme-toggle {
+            background: #fca311;
+            color: #14213d;
+            border: none;
+            padding: 10px 15px;
+            border-radius: 6px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .theme-toggle:hover {
+            background: white;
+            transform: translateY(-2px);
         }
 
         .hero {
@@ -108,6 +127,7 @@
 
         .project-card:hover {
             transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.10);
         }
 
         .project-icon {
@@ -196,6 +216,12 @@
             border-radius: 6px;
             text-decoration: none;
             font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: white;
+            transform: translateY(-3px);
         }
 
         footer {
@@ -209,13 +235,62 @@
             color: #fca311;
         }
 
+        /* DARK MODE */
+        body[data-theme="dark"] {
+            background: #101827;
+            color: #f1f5f9;
+        }
+
+        body[data-theme="dark"] .container {
+            color: #f1f5f9;
+        }
+
+        body[data-theme="dark"] .section-title p {
+            color: #cbd5e1;
+        }
+
+        body[data-theme="dark"] .project-card,
+        body[data-theme="dark"] .learning-section {
+            background: #1e293b;
+            color: #f1f5f9;
+        }
+
+        body[data-theme="dark"] .project-card p,
+        body[data-theme="dark"] .learning-section p {
+            color: #cbd5e1;
+        }
+
+        body[data-theme="dark"] .tag {
+            background: #334155;
+            color: #fca311;
+        }
+
+        body[data-theme="dark"] .status {
+            background: #493719;
+            color: #ffd27a;
+        }
+
+        body[data-theme="dark"] .theme-toggle {
+            background: #334155;
+            color: white;
+        }
+
+        body[data-theme="dark"] .theme-toggle:hover {
+            background: #475569;
+        }
+
         @media (max-width: 750px) {
+            header {
+                padding: 20px 5%;
+            }
+
             .header-content {
                 flex-direction: column;
             }
 
             nav {
                 justify-content: center;
+                gap: 15px;
             }
 
             .project-grid {
@@ -229,6 +304,10 @@
             .container {
                 width: 90%;
             }
+
+            .project-card {
+                padding: 22px;
+            }
         }
     </style>
 </head>
@@ -240,12 +319,16 @@
 
             <h2 class="logo">Kent L. Fernandez</h2>
 
-            <nav>
+            <nav aria-label="Main navigation">
                 <a href="index.html">Home</a>
                 <a href="about.html">About</a>
-                <a href="projects.html" class="active">Projects</a>
+                <a href="project.html" class="active">Projects</a>
                 <a href="contact.html">Contact</a>
             </nav>
+
+            <button class="theme-toggle" id="themeToggle" type="button">
+                🌙 Dark Mode
+            </button>
 
         </div>
     </header>
@@ -409,6 +492,39 @@
         <p>© 2026 <span>Kent L. Fernandez</span>. All Rights Reserved.</p>
         <p>Student at Shu-Te University | Personal Portfolio Website</p>
     </footer>
+
+    <script>
+        const themeToggle = document.getElementById("themeToggle");
+
+        // Load the saved theme
+        const savedTheme = localStorage.getItem("kentWebsiteTheme") || "light";
+
+        document.body.setAttribute("data-theme", savedTheme);
+
+        // Update button text
+        function updateThemeButton() {
+            if (document.body.getAttribute("data-theme") === "dark") {
+                themeToggle.textContent = "☀️ Light Mode";
+            } else {
+                themeToggle.textContent = "🌙 Dark Mode";
+            }
+        }
+
+        updateThemeButton();
+
+        // Switch between dark and light mode
+        themeToggle.addEventListener("click", function () {
+            const currentTheme = document.body.getAttribute("data-theme");
+
+            const newTheme = currentTheme === "dark" ? "light" : "dark";
+
+            document.body.setAttribute("data-theme", newTheme);
+
+            localStorage.setItem("kentWebsiteTheme", newTheme);
+
+            updateThemeButton();
+        });
+    </script>
 
 </body>
 </html>
